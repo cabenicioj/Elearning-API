@@ -1,0 +1,23 @@
+$kind: collection
+variables:
+  - key: bearer_token_1cbu
+    secret: true
+    disabled: false
+  - key: json_web_token_0xt8
+    secret: true
+    disabled: false
+  - key: json_web_token_0fby
+    secret: true
+    disabled: false
+  - key: json_web_token_0xxa
+    secret: true
+    disabled: false
+  - key: json_web_token_1aso
+    secret: true
+    disabled: false
+  - key: json_web_token_1daq
+    secret: true
+    disabled: false
+  - key: json_web_token_03uo
+    secret: true
+    disabled: false

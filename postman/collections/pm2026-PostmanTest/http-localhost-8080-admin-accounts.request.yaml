@@ -1,0 +1,23 @@
+$kind: http-request
+name: http://localhost:8080/admin/accounts
+description: ""
+url: http://localhost:8080/admin/accounts
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"admin1414@unnoba.edu.ar\",\r
+
+    \  \"password\": \"password123\",\r
+
+    \  \"name\":\"benicio\",\r
+
+    \  \"lastName\": \"avaca\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1daq}}"
+order: 18000

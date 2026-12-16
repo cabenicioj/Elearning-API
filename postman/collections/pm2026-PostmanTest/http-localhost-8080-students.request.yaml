@@ -1,0 +1,21 @@
+$kind: http-request
+name: http://localhost:8080/students
+description: ""
+url: http://localhost:8080/students
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Juan\",\r
+
+    \  \"lastname\": \"Perez\",\r
+
+    \  \"dni\": \"40162356\",\r
+
+    \  \"email\": \"alumno1@mail.com\",\r
+
+    \  \"password\": \"123\"\r
+
+    }"
+order: 11000

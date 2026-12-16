@@ -1,0 +1,10 @@
+$kind: http-request
+name: http://localhost:8080/students/enrollments
+description: ""
+url: http://localhost:8080/students/enrollments
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0fby}}"
+order: 7000

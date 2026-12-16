@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:8080/admin/approval-requests/2
+description: ""
+url: http://localhost:8080/admin/approval-requests/3
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"state\": \"APPROVED\",\r
+
+    \  \"adminComment\": \"Aprobado\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1daq}}"
+order: 12000

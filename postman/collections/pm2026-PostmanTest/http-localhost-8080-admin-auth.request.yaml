@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:8080/admin/auth
+description: ""
+url: http://localhost:8080/admin/auth
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"admin1414@unnoba.edu.ar\",\r
+
+    \  \"password\": \"password123\",\r
+
+    \  \"name\":\"benicio\",\r
+
+    \  \"lastName\": \"avaca\"\r
+
+    }"
+order: 13000

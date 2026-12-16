@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:8080/instructor/courses/4/approval-request
+description: ""
+url: http://localhost:8080/instructor/courses/4/approval-request
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"instructorComment\": \"Listo para aprobar\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1aso}}"
+order: 14000

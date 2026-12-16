@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://localhost:8080/students/auth
+description: ""
+url: http://localhost:8080/students/auth
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"alumno1@mail.com\",\r
+
+    \  \"password\": \"123\"\r
+
+    }"
+order: 10000

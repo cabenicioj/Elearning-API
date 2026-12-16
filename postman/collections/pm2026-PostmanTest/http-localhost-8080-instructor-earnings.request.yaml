@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://localhost:8080/instructor/earnings
+description: ""
+url: http://localhost:8080/instructor/earnings
+method: GET
+headers:
+  Authorization: "{{bearer_token_1cbu}}"
+body:
+  type: json
+  content: "{\r
+
+    \  \"comment\": \"Listo para revisión\"\r
+
+    }"
+order: 1000

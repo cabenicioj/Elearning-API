@@ -1,0 +1,25 @@
+$kind: http-request
+name: http://localhost:8080/instructor
+description: ""
+url: http://localhost:8080/instructor
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"benicio@mail.com\",\r
+
+    \    \"password\": \"unnoba123\",\r
+
+    \    \"specialityList\": [\"PROGRAMMING\"]\r
+
+    \r
+
+    \r
+
+    \r
+
+    \r
+
+    }"
+order: 22000

@@ -1,0 +1,29 @@
+$kind: http-request
+name: http://localhost:8080/instructor/courses
+description: ""
+url: http://localhost:8080/instructor/courses
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Programacion Multiplataforma\",\r
+
+    \  \"description\": \"Curso de prueba TP6\",\r
+
+    \  \"speciality\": \"PROGRAMMING\",\r
+
+    \  \"quota\": 30,\r
+
+    \  \"basePrice\": 1500.0,\r
+
+    \  \"firstDate\": \"2026-12-20\",\r
+
+    \  \"lastDate\": \"2027-02-20\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1aso}}"
+order: 15000

@@ -1,0 +1,13 @@
+$kind: http-request
+name: http://localhost:8080/student/enrollments
+description: ""
+url: http://localhost:8080/student/enrollments
+method: POST
+body:
+  type: json
+  content: "{\r\n  \"courseId\": 4\r\n}"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0fby}}"
+order: 8000
